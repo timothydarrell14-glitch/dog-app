@@ -17,3 +17,14 @@ button.addEventListener('click', () => {
         console.error("Error fetching Dog Data", error)
     });
 })
+
+// TRIAL IDEA---------------
+
+console.log(breeds)
+
+breeds.forEach(() => {
+
+    const breedList = document.getElementById('breeds-list')
+
+    return `<ul><li>${data.data.name}</li></ul>`
+})

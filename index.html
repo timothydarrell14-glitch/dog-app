@@ -5,26 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dog App</title>
     <link rel="stylesheet" href="style.css">
-    <script src="index.js" defer></script>
 </head>
 <body>
-    <header><h1>Welcome to Dojo Dog App</h1></header>
-    <main>
-        <h1>TYPES OF BREEDS</h1>
-        <div id="breeds-list">
+    <header><h1>Dog Explorer</h1></header>
+        <div>
+            <ul>
+                <li><button id="breeds-list">Breeds List</button></li>
+            </ul>
+        </div>
           <div>
+            <input type="text" id="dog-name" placeholder="Enter name of Dog Breed">
+                <button onclick= getName() id="dog-breed">Search</button><br>
+             </div>
+             <div>
              <ul>
-                <li><button id="dog-breed">Dog Breed</button></li>
+                <li><button id="dog-fact">Dog Facts</button></li>
              </ul>
-             <button id="dog-fact">Dog Facts</button>
-             <button>Load Groups</button>
+             </div>
+             <div>
+             <ul>
+                <li><button id="groups">Load Groups</button></li>
+             </ul>
+             </div>
              <p>Status Message</p>
              <p>Facts</p>
 
-          </div>
+          
         </div>
-
-    </main>
     <script src="index.js"></script>
 </body>
 </html>
